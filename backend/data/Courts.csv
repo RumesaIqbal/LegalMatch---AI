@@ -1,0 +1,41 @@
+﻿CourtID,Name,Location,Type
+1,Rawalpindi District Court,Karachi,High Court
+2,Lahore High Court,Quetta,Criminal
+3,Rawalpindi Civil,Rawalpindi,Criminal
+4,Quetta Civil,Quetta,District Court
+5,Peshawar Criminal,Quetta,High Court
+6,Peshawar Criminal,Rawalpindi,District Court
+7,Lahore Criminal,Multan,Criminal
+8,Lahore District Court,Faisalabad,Civil
+9,Rawalpindi High Court,Multan,Criminal
+10,Lahore Civil,Islamabad,Civil
+11,Quetta High Court,Peshawar,District Court
+12,Peshawar Family,Multan,Criminal
+13,Peshawar Civil,Lahore,High Court
+14,Multan High Court,Lahore,Family
+15,Peshawar District Court,Peshawar,Family
+16,Islamabad Criminal,Lahore,District Court
+17,Peshawar District Court,Rawalpindi,Criminal
+18,Karachi District Court,Islamabad,Family
+19,Faisalabad High Court,Karachi,Criminal
+20,Quetta Family,Faisalabad,Civil
+21,Karachi District Court,Lahore,District Court
+22,Lahore Civil,Multan,Family
+23,Faisalabad Family,Faisalabad,High Court
+24,Faisalabad Family,Islamabad,District Court
+25,Multan Criminal,Multan,District Court
+26,Faisalabad Civil,Lahore,Family
+27,Multan Family,Rawalpindi,Criminal
+28,Peshawar District Court,Karachi,Criminal
+29,Peshawar High Court,Multan,Criminal
+30,Karachi Criminal,Peshawar,Civil
+31,Rawalpindi Criminal,Lahore,Civil
+32,Lahore District Court,Karachi,Family
+33,Peshawar High Court,Faisalabad,Criminal
+34,Multan High Court,Quetta,District Court
+35,Karachi District Court,Quetta,Civil
+36,Peshawar Criminal,Lahore,District Court
+37,Quetta Civil,Quetta,Criminal
+38,Faisalabad High Court,Karachi,District Court
+39,Multan Civil,Islamabad,Civil
+40,Islamabad Criminal,Karachi,Family

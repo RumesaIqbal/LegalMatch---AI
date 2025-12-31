@@ -1,0 +1,261 @@
+BOOKING_ID,LAWYER_ID,CLIENT_NAME,CLIENT_EMAIL,CLIENT_PHONE,CASE_DETAILS,PREFERRED_DATE,PREFERRED_TIME,STATUS,CREATED_AT,UPDATED_AT,CASEID,CASEFILE
+BK0001,L23,Imran Hussain,imran.hussain30@yahoo.com,0319-0138586,Intellectual Property - Trademark,2026-01-19,09:00,Confirmed,2025-02-17 19:54:12,2025-07-18 19:54:12,CASE7685,documents/case_CASE7685.pdf
+BK0002,L04,Rizwan Umar,rizwan.umar430@hotmail.com,0314-1514872,Criminal Defense - FIR Quashing,2025-12-07,11:30,Completed,2025-10-07 19:54:12,2025-10-23 19:54:12,CASE7767,documents/case_CASE7767.pdf
+BK0003,L17,Rukhsar Cheema,rukhsar.cheema535@gmail.com,0329-9966579,Tenant Rights Protection,2025-11-30,13:30,Confirmed,2024-12-31 19:54:12,2025-10-12 19:54:12,CASE6767,documents/case_CASE6767.pdf
+BK0004,L08,Ali Khan,ali.khan857@live.com,0330-5707943,Intellectual Property - Trademark,2026-01-22,13:30,Confirmed,2025-01-08 19:54:12,2025-01-08 19:54:12,CASE5368,documents/case_CASE5368.pdf
+BK0005,L11,Ayesha Malik,ayesha.malik605@outlook.com,0309-2041262,Domestic Violence Case,2025-12-14,14:30,Pending,2025-08-28 19:54:12,2025-09-20 19:54:12,CASE5035,documents/case_CASE5035.pdf
+BK0006,L12,Yasmin Javed,yasmin.javed994@gmail.com,0347-0077917,Criminal Defense - FIR Quashing,2025-12-12,12:30,Pending,2025-11-19 19:54:12,2025-11-21 19:54:12,CASE5828,documents/case_CASE5828.pdf
+BK0007,L14,Maria Khan,maria.khan252@hotmail.com,0333-6853532,Intellectual Property - Trademark,2026-01-20,16:00,Confirmed,2025-06-26 19:54:12,2025-06-26 19:54:12,CASE1445,documents/case_CASE1445.pdf
+BK0008,L10,Iram Umar,iram.umar465@gmail.com,0304-6077145,Personal Injury Claim - Accident,2026-02-20,11:30,Confirmed,2025-09-13 19:54:12,2025-11-23 19:54:12,CASE6263,documents/case_CASE6263.pdf
+BK0009,L09,Qurat Jamil,qurat.jamil489@gmail.com,0310-9089556,Property Dispute - Land Ownership,2026-02-20,11:30,Cancelled,2025-01-09 19:54:12,2025-07-07 19:54:12,CASE9607,documents/case_CASE9607.pdf
+BK0010,L04,Bilal Iqbal,bilal.iqbal825@gmail.com,0322-2848895,Employment Dispute - Termination,2026-01-31,09:00,Pending,2025-06-07 19:54:12,2025-06-07 19:54:12,CASE4109,documents/case_CASE4109.pdf
+BK0011,L11,Bushra Baig,bushra.baig613@live.com,0320-5007318,Business License Application,2026-02-05,13:30,Confirmed,2025-07-03 19:54:12,2025-09-05 19:54:12,CASE6983,documents/case_CASE6983.pdf
+BK0012,L02,Amina Zia,amina.zia156@yahoo.com,0322-4712479,Business Contract - Partnership,2026-01-30,10:00,Pending,2025-10-25 19:54:12,2025-10-25 19:54:12,CASE9187,documents/case_CASE9187.pdf
+BK0013,L02,Abdullah Dawood,abdullah.dawood341@hotmail.com,0313-8385545,Child Custody Battle,2026-01-18,12:00,Pending,2024-12-06 19:54:12,2024-12-06 19:54:12,CASE7289,documents/case_CASE7289.pdf
+BK0014,L02,Rabia Shah,rabia.shah524@hotmail.com,0330-0951473,Business Contract - Partnership,2025-12-28,10:30,Confirmed,2025-09-17 19:54:12,2025-09-17 19:54:12,CASE4735,documents/case_CASE4735.pdf
+BK0015,L19,Tahira Jamil,tahira.jamil163@live.com,0341-2643240,Labor Union Dispute,2025-12-23,15:00,Confirmed,2024-12-28 19:54:12,2025-07-21 19:54:12,CASE3612,documents/case_CASE3612.pdf
+BK0016,L22,Laiba Saeed,laiba.saeed696@live.com,0344-6747517,Immigration Case - Visa Issues,2026-02-02,09:00,Confirmed,2025-11-12 19:54:12,2025-11-12 19:54:12,CASE1702,documents/case_CASE1702.pdf
+BK0017,L13,Luqman Rashid,luqman.rashid345@live.com,0316-8617944,Insurance Claim Dispute,2025-12-22,11:30,Pending,2025-04-28 19:54:12,2025-06-10 19:54:12,CASE1397,documents/case_CASE1397.pdf
+BK0018,L19,Sana Rashid,sana.rashid924@gmail.com,0322-8070436,Divorce Proceedings - Khula,2025-12-27,17:30,Pending,2025-10-30 19:54:12,2025-10-30 19:54:12,CASE2250,documents/case_CASE2250.pdf
+BK0019,L21,Danish Pervaiz,danish.pervaiz51@gmail.com,0340-0623117,Business License Application,2025-12-25,13:30,Cancelled,2025-10-30 19:54:12,2025-11-09 19:54:12,CASE3187,documents/case_CASE3187.pdf
+BK0020,L21,Ayesha Alam,ayesha.alam387@live.com,0328-8660238,Tenant Rights Protection,2025-12-25,09:30,Completed,2025-06-01 19:54:12,2025-09-07 19:54:12,CASE6965,documents/case_CASE6965.pdf
+BK0021,L25,Majid Pervaiz,majid.pervaiz938@yahoo.com,0307-4950032,Property Dispute - Land Ownership,2025-12-08,17:00,Pending,2025-06-30 19:54:12,2025-09-03 19:54:12,CASE4481,documents/case_CASE4481.pdf
+BK0022,L02,Adnan Hussain,adnan.hussain421@outlook.com,0348-9102531,Corruption Case - NAB Reference,2026-02-14,13:30,Confirmed,2025-05-06 19:54:12,2025-10-23 19:54:12,CASE6351,documents/case_CASE6351.pdf
+BK0023,L20,Rabia Nawaz,rabia.nawaz889@yahoo.com,0338-3273560,Employment Dispute - Termination,2026-01-03,12:00,Confirmed,2025-10-02 19:54:12,2025-10-02 19:54:12,CASE3307,documents/case_CASE3307.pdf
+BK0024,L13,Farah Yousuf,farah.yousuf895@outlook.com,0320-7341028,Business Contract - Partnership,2026-01-22,12:30,Confirmed,2025-06-05 19:54:12,2025-10-25 19:54:12,CASE7049,documents/case_CASE7049.pdf
+BK0025,L11,Bisma Farooq,bisma.farooq872@hotmail.com,0329-3632962,Drug Offense Defense,2026-01-23,10:00,Completed,2025-08-15 19:54:12,2025-09-05 19:54:12,CASE6809,documents/case_CASE6809.pdf
+BK0026,L01,Varda Warsi,varda.warsi443@outlook.com,0340-9541883,Court Marriage Registration,2025-12-15,09:30,Confirmed,2025-07-30 19:54:12,2025-07-30 19:54:12,CASE5731,documents/case_CASE5731.pdf
+BK0027,L19,Yasmin Javed,yasmin.javed775@hotmail.com,0325-7778980,Court Marriage Registration,2026-01-15,13:30,Confirmed,2025-10-15 19:54:12,2025-10-18 19:54:12,CASE7857,documents/case_CASE7857.pdf
+BK0028,L08,Erum Ahmed,erum.ahmed497@yahoo.com,0334-5649497,Personal Injury Claim - Accident,2026-01-12,14:00,Confirmed,2025-05-06 19:54:12,2025-07-19 19:54:12,CASE8411,documents/case_CASE8411.pdf
+BK0029,L24,Usman Iqbal,usman.iqbal411@gmail.com,0348-0679732,Court Marriage Registration,2026-02-08,11:00,Completed,2025-06-26 19:54:12,2025-06-26 19:54:12,CASE2275,documents/case_CASE2275.pdf
+BK0030,L17,Zara Siddiqui,zara.siddiqui671@gmail.com,0344-1622772,Drug Offense Defense,2025-12-11,17:00,Confirmed,2025-06-10 19:54:12,2025-10-14 19:54:12,CASE1227,documents/case_CASE1227.pdf
+BK0031,L05,Saad Bashir,saad.bashir755@gmail.com,0318-4914608,Property Transfer - Registry,2025-12-14,11:00,Confirmed,2025-03-19 19:54:12,2025-03-19 19:54:12,CASE8375,documents/case_CASE8375.pdf
+BK0032,L17,Bilal Mirza,bilal.mirza249@gmail.com,0310-1370163,Personal Injury Claim - Accident,2025-12-06,17:30,Confirmed,2025-11-06 19:54:12,2025-11-06 19:54:12,CASE9081,documents/case_CASE9081.pdf
+BK0033,L18,Chanda Baig,chanda.baig615@outlook.com,0340-7016645,Property Dispute - Land Ownership,2026-02-16,14:30,Completed,2025-10-01 19:54:12,2025-11-05 19:54:12,CASE1174,documents/case_CASE1174.pdf
+BK0034,L20,Ehsan Khan,ehsan.khan613@live.com,0334-3411707,Domestic Violence Case,2026-01-03,15:00,Pending,2025-08-20 19:54:12,2025-08-20 19:54:12,CASE4083,documents/case_CASE4083.pdf
+BK0035,L06,Nida Cheema,nida.cheema670@live.com,0303-4740907,Rental Agreement - Eviction,2026-02-05,14:30,Confirmed,2025-08-06 19:54:12,2025-08-06 19:54:12,CASE7293,documents/case_CASE7293.pdf
+BK0036,L24,Khadija Saeed,khadija.saeed901@gmail.com,0315-7298543,Insurance Claim Dispute,2026-01-12,09:00,Confirmed,2025-03-12 19:54:12,2025-07-27 19:54:12,CASE1573,documents/case_CASE1573.pdf
+BK0037,L04,Usman Alam,usman.alam802@hotmail.com,0323-8088578,Labor Union Dispute,2025-11-25,16:00,Pending,2025-11-03 19:54:12,2025-11-03 19:54:12,CASE4499,documents/case_CASE4499.pdf
+BK0038,L16,Kiran Jamil,kiran.jamil696@yahoo.com,0343-4624020,Consumer Protection Case,2025-11-24,10:30,Pending,2025-08-03 19:54:12,2025-10-04 19:54:12,CASE7941,documents/case_CASE7941.pdf
+BK0039,L25,Gulnaz Pervaiz,gulnaz.pervaiz393@gmail.com,0332-2729650,Property Transfer - Registry,2025-12-25,12:00,Completed,2025-04-26 19:54:12,2025-04-26 19:54:12,CASE6455,documents/case_CASE6455.pdf
+BK0040,L24,Kamran Dawood,kamran.dawood743@live.com,0307-8032938,Employment Dispute - Termination,2026-01-18,09:00,Confirmed,2025-10-25 19:54:12,2025-11-13 19:54:12,CASE8655,documents/case_CASE8655.pdf
+BK0041,L20,Haris Alam,haris.alam904@outlook.com,0334-0365608,Bank Loan Recovery,2025-12-07,16:00,Confirmed,2025-11-19 19:54:12,2025-11-19 19:54:12,CASE2481,documents/case_CASE2481.pdf
+BK0042,L10,Sara Pervaiz,sara.pervaiz373@outlook.com,0326-3014292,Tenant Rights Protection,2026-01-06,11:00,Completed,2025-07-11 19:54:12,2025-10-27 19:54:12,CASE5091,documents/case_CASE5091.pdf
+BK0043,L06,Sana Saeed,sana.saeed394@yahoo.com,0320-9499270,Divorce Proceedings - Khula,2026-01-26,14:30,Confirmed,2025-09-02 19:54:12,2025-11-22 19:54:12,CASE3746,documents/case_CASE3746.pdf
+BK0044,L12,Khalid Cheema,khalid.cheema925@yahoo.com,0343-2547711,Domestic Violence Case,2026-01-27,14:00,Pending,2025-09-16 19:54:12,2025-11-15 19:54:12,CASE9396,documents/case_CASE9396.pdf
+BK0045,L11,Adnan Ahmed,adnan.ahmed893@hotmail.com,0309-8617938,Divorce Proceedings - Khula,2026-02-18,11:30,Confirmed,2025-09-28 19:54:12,2025-10-22 19:54:12,CASE8744,documents/case_CASE8744.pdf
+BK0046,L19,Rukhsar Farooq,rukhsar.farooq969@outlook.com,0311-1583128,Consumer Protection Case,2026-01-19,15:00,Confirmed,2025-01-03 19:54:12,2025-06-26 19:54:12,CASE6502,documents/case_CASE6502.pdf
+BK0047,L17,Nasir Zafar,nasir.zafar874@gmail.com,0344-7641821,Consumer Protection Case,2026-02-04,16:00,Pending,2025-03-08 19:54:12,2025-03-08 19:54:12,CASE3331,documents/case_CASE3331.pdf
+BK0048,L22,Javed Chaudhry,javed.chaudhry924@gmail.com,0318-9324618,Court Marriage Registration,2025-11-30,10:00,Confirmed,2025-04-05 19:54:12,2025-08-16 19:54:12,CASE4547,documents/case_CASE4547.pdf
+BK0049,L24,Nasir Gill,nasir.gill582@hotmail.com,0301-1779711,Rental Agreement - Eviction,2025-12-17,11:00,Confirmed,2024-12-28 19:54:12,2024-12-28 19:54:12,CASE8536,documents/case_CASE8536.pdf
+BK0050,L04,Chanda Khan,chanda.khan743@gmail.com,0315-9193549,Immigration Case - Visa Issues,2025-12-06,11:30,Confirmed,2025-09-15 19:54:12,2025-09-25 19:54:12,CASE2467,documents/case_CASE2467.pdf
+BK0051,L09,Waqas Khalid,waqas.khalid296@outlook.com,0348-6052156,Tax Evasion Defense,2025-11-30,17:00,Confirmed,2025-10-22 19:54:12,2025-10-22 19:54:12,CASE7812,documents/case_CASE7812.pdf
+BK0052,L14,Maria Jamil,maria.jamil803@live.com,0306-4921115,Bank Loan Recovery,2025-12-07,17:00,Completed,2025-01-24 19:54:12,2025-07-19 19:54:12,CASE3316,documents/case_CASE3316.pdf
+BK0053,L02,Fahad Jamil,fahad.jamil168@gmail.com,0317-5794027,Banking Fraud Case,2026-01-25,17:30,Confirmed,2025-04-04 19:54:12,2025-08-05 19:54:12,CASE4218,documents/case_CASE4218.pdf
+BK0054,L16,Nida Malik,nida.malik573@gmail.com,0332-4466971,Criminal Defense - FIR Quashing,2026-01-09,16:00,Completed,2025-09-03 19:54:12,2025-09-03 19:54:12,CASE6922,documents/case_CASE6922.pdf
+BK0055,L09,Farhan Pervaiz,farhan.pervaiz283@hotmail.com,0321-5480155,Domestic Violence Case,2026-01-07,16:00,Completed,2025-01-28 19:54:12,2025-11-20 19:54:12,CASE6198,documents/case_CASE6198.pdf
+BK0056,L24,Faisal Javed,faisal.javed671@outlook.com,0336-5412422,Labor Union Dispute,2026-01-01,13:30,Completed,2025-03-24 19:54:12,2025-03-24 19:54:12,CASE7691,documents/case_CASE7691.pdf
+BK0057,L08,Luqman Hussain,luqman.hussain15@hotmail.com,0349-2701679,Personal Injury Claim - Accident,2026-01-04,12:00,Confirmed,2025-04-03 19:54:12,2025-04-03 19:54:12,CASE2376,documents/case_CASE2376.pdf
+BK0058,L16,Arsalan Saeed,arsalan.saeed531@yahoo.com,0309-0163519,Cyber Crime Complaint,2026-02-13,16:30,Completed,2025-04-08 19:54:12,2025-11-21 19:54:12,CASE1868,documents/case_CASE1868.pdf
+BK0059,L03,Omar Tanveer,omar.tanveer837@hotmail.com,0323-4140595,Family Inheritance - Waris Certificate,2026-01-28,12:30,Confirmed,2025-09-29 19:54:12,2025-09-29 19:54:12,CASE5249,documents/case_CASE5249.pdf
+BK0060,L03,Bushra Alam,bushra.alam584@hotmail.com,0339-9113476,Labor Union Dispute,2025-12-12,15:00,Completed,2025-05-02 19:54:12,2025-05-02 19:54:12,CASE5081,documents/case_CASE5081.pdf
+BK0061,L11,Ahmed Bashir,ahmed.bashir913@hotmail.com,0346-1640306,Property Transfer - Registry,2026-02-18,15:00,Confirmed,2025-08-12 19:54:12,2025-11-14 19:54:12,CASE3213,documents/case_CASE3213.pdf
+BK0062,L06,Hussain Chaudhry,hussain.chaudhry587@yahoo.com,0316-8950551,Banking Fraud Case,2025-11-25,09:00,Confirmed,2025-02-18 19:54:12,2025-06-27 19:54:12,CASE5111,documents/case_CASE5111.pdf
+BK0063,L01,Asif Ahmed,asif.ahmed226@yahoo.com,0317-8938038,Business Contract - Partnership,2026-01-01,09:30,Completed,2025-09-29 19:54:12,2025-11-17 19:54:12,CASE1177,documents/case_CASE1177.pdf
+BK0064,L14,Arsalan Hashmi,arsalan.hashmi573@yahoo.com,0327-5070459,Immigration Case - Visa Issues,2025-12-27,16:00,Pending,2025-07-08 19:54:12,2025-07-08 19:54:12,CASE8683,documents/case_CASE8683.pdf
+BK0065,L14,Mariam Siddiqui,mariam.siddiqui308@outlook.com,0313-9197655,Insurance Claim Dispute,2025-12-12,10:30,Completed,2025-05-25 19:54:12,2025-05-25 19:54:12,CASE7375,documents/case_CASE7375.pdf
+BK0066,L19,Chanda Rashid,chanda.rashid980@gmail.com,0322-1206751,Employment Dispute - Termination,2026-02-11,17:30,Confirmed,2025-03-17 19:54:12,2025-05-29 19:54:12,CASE1406,documents/case_CASE1406.pdf
+BK0067,L05,Babar Mughal,babar.mughal434@yahoo.com,0319-8766963,Property Transfer - Registry,2026-01-05,16:30,Completed,2025-02-11 19:54:12,2025-07-09 19:54:12,CASE4751,documents/case_CASE4751.pdf
+BK0068,L21,Saba Ahmed,saba.ahmed154@outlook.com,0323-2873114,Property Transfer - Registry,2026-01-10,13:30,Pending,2025-11-11 19:54:12,2025-11-11 19:54:12,CASE9129,documents/case_CASE9129.pdf
+BK0069,L04,Shahid Saeed,shahid.saeed379@gmail.com,0343-7977430,Rental Agreement - Eviction,2025-12-24,14:00,Confirmed,2025-03-18 19:54:12,2025-06-12 19:54:12,CASE9569,documents/case_CASE9569.pdf
+BK0070,L04,Ayesha Mirza,ayesha.mirza677@hotmail.com,0344-1475105,Business Contract - Partnership,2026-01-05,16:30,Pending,2025-10-14 19:54:12,2025-10-14 19:54:12,CASE7374,documents/case_CASE7374.pdf
+BK0071,L14,Nadeem Bashir,nadeem.bashir289@gmail.com,0329-5529957,Business Contract - Partnership,2025-11-30,11:00,Confirmed,2025-10-28 19:54:12,2025-11-19 19:54:12,CASE2672,documents/case_CASE2672.pdf
+BK0072,L07,Majid Raza,majid.raza907@outlook.com,0325-1224015,Cyber Crime Complaint,2026-02-07,14:00,Pending,2025-10-12 19:54:12,2025-10-31 19:54:12,CASE8097,documents/case_CASE8097.pdf
+BK0073,L21,Fatima Warsi,fatima.warsi94@outlook.com,0347-4195502,Drug Offense Defense,2026-02-07,13:00,Confirmed,2025-07-12 19:54:12,2025-07-12 19:54:12,CASE5759,documents/case_CASE5759.pdf
+BK0074,L20,Saad Khan,saad.khan29@live.com,0314-7489542,Consumer Protection Case,2025-11-25,17:00,Confirmed,2025-02-15 19:54:12,2025-08-01 19:54:12,CASE2777,documents/case_CASE2777.pdf
+BK0075,L20,Bisma Nawaz,bisma.nawaz451@outlook.com,0309-6380629,Corruption Case - NAB Reference,2026-01-16,10:30,Pending,2025-10-12 19:54:12,2025-10-12 19:54:12,CASE4909,documents/case_CASE4909.pdf
+BK0076,L18,Tariq Chaudhry,tariq.chaudhry144@live.com,0305-1695253,Labor Union Dispute,2026-02-03,14:30,Confirmed,2025-01-10 19:54:12,2025-10-22 19:54:12,CASE6785,documents/case_CASE6785.pdf
+BK0077,L02,Qurat Raza,qurat.raza81@yahoo.com,0319-3145363,Employment Dispute - Termination,2026-01-20,16:30,Pending,2025-06-17 19:54:12,2025-06-17 19:54:12,CASE6808,documents/case_CASE6808.pdf
+BK0078,L06,Erum Zafar,erum.zafar147@outlook.com,0320-2791998,Immigration Case - Visa Issues,2026-02-10,13:30,Confirmed,2025-06-14 19:54:12,2025-06-14 19:54:12,CASE2315,documents/case_CASE2315.pdf
+BK0079,L05,Sana Dawood,sana.dawood400@hotmail.com,0340-1574647,Business Contract - Partnership,2025-12-18,17:30,Completed,2024-12-17 19:54:12,2025-06-28 19:54:12,CASE6024,documents/case_CASE6024.pdf
+BK0080,L05,Kiran Rashid,kiran.rashid861@hotmail.com,0311-1304618,Business Contract - Partnership,2025-12-26,10:00,Pending,2025-06-09 19:54:12,2025-06-20 19:54:12,CASE5696,documents/case_CASE5696.pdf
+BK0081,L06,Gulnaz Baig,gulnaz.baig164@live.com,0332-6565604,Business License Application,2026-01-20,16:30,Pending,2025-07-29 19:54:12,2025-08-11 19:54:12,CASE8080,documents/case_CASE8080.pdf
+BK0082,L04,Bisma Hashmi,bisma.hashmi749@outlook.com,0326-3002666,Banking Fraud Case,2026-01-08,09:00,Confirmed,2025-10-28 19:54:12,2025-10-28 19:54:12,CASE8269,documents/case_CASE8269.pdf
+BK0083,L08,Imran Jamil,imran.jamil475@gmail.com,0343-8850591,Court Marriage Registration,2025-12-09,13:00,Completed,2025-08-27 19:54:12,2025-08-27 19:54:12,CASE8460,documents/case_CASE8460.pdf
+BK0084,L23,Hira Zia,hira.zia867@hotmail.com,0306-2200039,Business Contract - Partnership,2025-12-16,13:30,Pending,2025-06-26 19:54:12,2025-07-17 19:54:12,CASE7449,documents/case_CASE7449.pdf
+BK0085,L04,Asif Alam,asif.alam395@outlook.com,0309-7880570,Consumer Protection Case,2025-12-10,10:00,Confirmed,2025-04-07 19:54:12,2025-04-07 19:54:12,CASE2865,documents/case_CASE2865.pdf
+BK0086,L06,Imran Mughal,imran.mughal558@outlook.com,0318-7975682,Court Marriage Registration,2025-12-15,09:00,Pending,2025-08-09 19:54:12,2025-11-21 19:54:12,CASE9548,documents/case_CASE9548.pdf
+BK0087,L02,Muhammad Dawood,muhammad.dawood488@hotmail.com,0322-0097203,Intellectual Property - Trademark,2026-01-25,17:00,Completed,2025-01-24 19:54:12,2025-09-28 19:54:12,CASE5121,documents/case_CASE5121.pdf
+BK0088,L16,Asif Virk,asif.virk757@live.com,0320-7368575,Labor Union Dispute,2025-12-15,10:00,Confirmed,2025-10-16 19:54:12,2025-10-16 19:54:12,CASE5638,documents/case_CASE5638.pdf
+BK0089,L08,Mehak Abbasi,mehak.abbasi357@live.com,0306-1196089,Child Custody Battle,2025-12-23,11:30,Confirmed,2025-04-20 19:54:12,2025-05-27 19:54:12,CASE3484,documents/case_CASE3484.pdf
+BK0090,L23,Rabia Khalid,rabia.khalid475@live.com,0327-7201114,Employment Dispute - Termination,2025-12-01,16:00,Pending,2025-07-31 19:54:12,2025-09-02 19:54:12,CASE5162,documents/case_CASE5162.pdf
+BK0091,L13,Faisal Baig,faisal.baig830@gmail.com,0349-4352840,Tax Evasion Defense,2025-12-04,16:30,Pending,2025-10-10 19:54:12,2025-10-10 19:54:12,CASE4452,documents/case_CASE4452.pdf
+BK0092,L01,Tariq Shah,tariq.shah254@live.com,0326-9141886,Bank Loan Recovery,2025-12-04,15:00,Confirmed,2025-03-01 19:54:12,2025-07-01 19:54:12,CASE8411,documents/case_CASE8411.pdf
+BK0093,L16,Luqman Ali,luqman.ali694@outlook.com,0308-2678702,Cyber Crime Complaint,2025-12-18,11:30,Confirmed,2025-11-17 19:54:12,2025-11-23 19:54:12,CASE5037,documents/case_CASE5037.pdf
+BK0094,L19,Ahmed Saeed,ahmed.saeed375@gmail.com,0342-4787763,Domestic Violence Case,2025-12-10,13:00,Completed,2024-12-21 19:54:12,2024-12-21 19:54:12,CASE8548,documents/case_CASE8548.pdf
+BK0095,L03,Bisma Bashir,bisma.bashir663@live.com,0310-6766015,Employment Dispute - Termination,2026-01-30,10:00,Pending,2025-05-08 19:54:12,2025-11-04 19:54:12,CASE8812,documents/case_CASE8812.pdf
+BK0096,L14,Fatima Sheikh,fatima.sheikh833@hotmail.com,0335-3173912,Employment Dispute - Termination,2026-01-01,09:30,Pending,2025-01-09 19:54:12,2025-01-09 19:54:12,CASE4522,documents/case_CASE4522.pdf
+BK0097,L01,Fahad Khalid,fahad.khalid639@yahoo.com,0347-1043623,Employment Dispute - Termination,2025-12-05,15:30,Completed,2025-02-04 19:54:12,2025-08-20 19:54:12,CASE9389,documents/case_CASE9389.pdf
+BK0098,L25,Qurat Chaudhry,qurat.chaudhry467@yahoo.com,0300-9894946,Tenant Rights Protection,2025-11-29,13:30,Confirmed,2025-01-10 19:54:12,2025-01-10 19:54:12,CASE2726,documents/case_CASE2726.pdf
+BK0099,L03,Sadia Ali,sadia.ali517@outlook.com,0331-3279016,Banking Fraud Case,2026-02-15,12:00,Completed,2025-08-07 19:54:12,2025-08-07 19:54:12,CASE1884,documents/case_CASE1884.pdf
+BK0100,L24,Babar Gill,babar.gill737@outlook.com,0300-1242329,Divorce Proceedings - Khula,2026-02-04,09:00,Confirmed,2025-04-20 19:54:12,2025-06-20 19:54:12,CASE3435,documents/case_CASE3435.pdf
+BK0101,L04,Hamza Jamil,hamza.jamil353@outlook.com,0315-6438598,Tenant Rights Protection,2026-01-11,13:00,Confirmed,2025-07-22 19:54:12,2025-11-23 19:54:12,CASE3810,documents/case_CASE3810.pdf
+BK0102,L04,Mariam Yaqoob,mariam.yaqoob562@gmail.com,0321-4396331,Business Contract - Partnership,2026-02-14,15:00,Confirmed,2025-04-12 19:54:12,2025-10-21 19:54:12,CASE6243,documents/case_CASE6243.pdf
+BK0103,L21,Kiran Qureshi,kiran.qureshi186@hotmail.com,0338-9799529,Labor Union Dispute,2025-12-22,11:30,Pending,2025-08-16 19:54:12,2025-08-16 19:54:12,CASE4291,documents/case_CASE4291.pdf
+BK0104,L23,Tariq Dawood,tariq.dawood417@gmail.com,0336-3738741,Family Inheritance - Waris Certificate,2026-01-08,15:30,Pending,2025-01-07 19:54:12,2025-07-02 19:54:12,CASE4677,documents/case_CASE4677.pdf
+BK0105,L13,Qurat Warsi,qurat.warsi810@live.com,0336-9619358,Domestic Violence Case,2026-01-13,14:30,Confirmed,2025-01-10 19:54:12,2025-01-10 19:54:12,CASE3305,documents/case_CASE3305.pdf
+BK0106,L20,Palwasha Pervaiz,palwasha.pervaiz105@gmail.com,0304-9386036,Personal Injury Claim - Accident,2026-01-21,14:30,Confirmed,2025-05-25 19:54:12,2025-09-27 19:54:12,CASE8029,documents/case_CASE8029.pdf
+BK0107,L20,Junaid Jamil,junaid.jamil979@hotmail.com,0343-2315058,Banking Fraud Case,2026-01-15,16:00,Confirmed,2025-03-16 19:54:12,2025-03-16 19:54:12,CASE6678,documents/case_CASE6678.pdf
+BK0108,L11,Haris Jamil,haris.jamil813@yahoo.com,0334-6885691,Immigration Case - Visa Issues,2025-12-22,09:30,Pending,2025-08-09 19:54:12,2025-09-25 19:54:12,CASE2798,documents/case_CASE2798.pdf
+BK0109,L01,Hira Dawood,hira.dawood305@outlook.com,0349-4999919,Business Contract - Partnership,2025-12-26,13:30,Confirmed,2024-12-21 19:54:12,2025-05-31 19:54:12,CASE6888,documents/case_CASE6888.pdf
+BK0110,L02,Wajiha Pervaiz,wajiha.pervaiz563@outlook.com,0348-7027653,Employment Dispute - Termination,2025-11-29,17:30,Completed,2025-08-18 19:54:12,2025-08-18 19:54:12,CASE4172,documents/case_CASE4172.pdf
+BK0111,L06,Uzma Siddiqui,uzma.siddiqui46@gmail.com,0329-7419140,Family Inheritance - Waris Certificate,2026-01-02,14:30,Confirmed,2025-10-07 19:54:12,2025-10-07 19:54:12,CASE4332,documents/case_CASE4332.pdf
+BK0112,L22,Erum Alam,erum.alam614@gmail.com,0318-9218327,Bank Loan Recovery,2026-02-09,15:00,Confirmed,2025-11-03 19:54:12,2025-11-23 19:54:12,CASE3799,documents/case_CASE3799.pdf
+BK0113,L01,Amina Zafar,amina.zafar237@hotmail.com,0311-0109585,Business Contract - Partnership,2025-12-25,16:30,Confirmed,2025-01-22 19:54:12,2025-01-22 19:54:12,CASE1571,documents/case_CASE1571.pdf
+BK0114,L12,Chanda Umar,chanda.umar690@live.com,0318-3645373,Business Contract - Partnership,2025-12-08,13:00,Completed,2025-07-03 19:54:12,2025-07-03 19:54:12,CASE8418,documents/case_CASE8418.pdf
+BK0115,L18,Varda Pervaiz,varda.pervaiz408@gmail.com,0315-3816066,Drug Offense Defense,2026-01-04,12:00,Confirmed,2025-06-07 19:54:12,2025-06-07 19:54:12,CASE7276,documents/case_CASE7276.pdf
+BK0116,L09,Khadija Qureshi,khadija.qureshi654@outlook.com,0308-2416086,Personal Injury Claim - Accident,2026-02-12,11:00,Confirmed,2025-05-24 19:54:12,2025-05-24 19:54:12,CASE7182,documents/case_CASE7182.pdf
+BK0117,L01,Tariq Mughal,tariq.mughal752@live.com,0317-3941250,Family Inheritance - Waris Certificate,2026-01-17,15:30,Completed,2024-12-03 19:54:12,2025-06-13 19:54:12,CASE7251,documents/case_CASE7251.pdf
+BK0118,L19,Tariq Raza,tariq.raza53@hotmail.com,0313-2364579,Insurance Claim Dispute,2025-11-27,10:00,Completed,2025-03-06 19:54:12,2025-03-06 19:54:12,CASE3426,documents/case_CASE3426.pdf
+BK0119,L13,Babar Qureshi,babar.qureshi589@live.com,0340-9189418,Child Custody Battle,2026-01-20,13:00,Confirmed,2025-07-23 19:54:12,2025-08-19 19:54:12,CASE4891,documents/case_CASE4891.pdf
+BK0120,L02,Hina Sheikh,hina.sheikh522@yahoo.com,0317-5378194,Bank Loan Recovery,2026-01-22,11:30,Pending,2025-05-08 19:54:12,2025-05-08 19:54:12,CASE9808,documents/case_CASE9808.pdf
+BK0121,L10,Waqas Hashmi,waqas.hashmi198@gmail.com,0321-8059063,Family Inheritance - Waris Certificate,2025-12-21,14:30,Pending,2025-07-24 19:54:12,2025-07-24 19:54:12,CASE5099,documents/case_CASE5099.pdf
+BK0122,L03,Amina Abbasi,amina.abbasi428@yahoo.com,0333-7852115,Criminal Defense - FIR Quashing,2026-01-03,13:00,Confirmed,2025-02-27 19:54:12,2025-10-04 19:54:12,CASE1100,documents/case_CASE1100.pdf
+BK0123,L06,Asif Ali,asif.ali824@yahoo.com,0316-1313980,Child Custody Battle,2025-12-31,16:30,Confirmed,2025-10-15 19:54:12,2025-10-15 19:54:12,CASE5806,documents/case_CASE5806.pdf
+BK0124,L19,Anum Khan,anum.khan824@hotmail.com,0337-6695668,Business Contract - Partnership,2025-12-10,13:30,Pending,2025-03-29 19:54:12,2025-03-29 19:54:12,CASE2359,documents/case_CASE2359.pdf
+BK0125,L13,Zainab Butt,zainab.butt413@yahoo.com,0312-5509817,Bank Loan Recovery,2025-12-04,17:30,Confirmed,2025-04-19 19:54:12,2025-04-19 19:54:12,CASE7796,documents/case_CASE7796.pdf
+BK0126,L02,Khalid Virk,khalid.virk848@live.com,0342-2016445,Court Marriage Registration,2026-02-02,11:30,Pending,2025-05-06 19:54:12,2025-08-15 19:54:12,CASE7618,documents/case_CASE7618.pdf
+BK0127,L22,Amina Pervaiz,amina.pervaiz300@outlook.com,0301-4922378,Consumer Protection Case,2025-12-18,11:30,Completed,2025-04-13 19:54:12,2025-09-01 19:54:12,CASE4159,documents/case_CASE4159.pdf
+BK0128,L03,Rizwan Cheema,rizwan.cheema354@gmail.com,0328-7239028,Corruption Case - NAB Reference,2026-02-20,12:00,Pending,2024-12-08 19:54:12,2025-11-09 19:54:12,CASE8407,documents/case_CASE8407.pdf
+BK0129,L23,Ehsan Farooq,ehsan.farooq813@yahoo.com,0325-6958604,Child Custody Battle,2026-01-19,17:00,Completed,2025-07-03 19:54:12,2025-07-03 19:54:12,CASE3308,documents/case_CASE3308.pdf
+BK0130,L20,Laiba Abbasi,laiba.abbasi611@live.com,0345-8591112,Immigration Case - Visa Issues,2026-02-15,16:00,Confirmed,2025-09-19 19:54:12,2025-09-28 19:54:12,CASE3991,documents/case_CASE3991.pdf
+BK0131,L15,Hussain Sheikh,hussain.sheikh274@hotmail.com,0317-3653520,Drug Offense Defense,2026-02-09,12:30,Confirmed,2025-08-24 19:54:12,2025-08-24 19:54:12,CASE7918,documents/case_CASE7918.pdf
+BK0132,L12,Saba Abbasi,saba.abbasi847@live.com,0332-3989173,Business License Application,2026-01-07,14:30,Completed,2025-09-20 19:54:12,2025-09-29 19:54:12,CASE8849,documents/case_CASE8849.pdf
+BK0133,L24,Mehak Cheema,mehak.cheema241@yahoo.com,0310-8036309,Business Contract - Partnership,2026-02-18,14:00,Confirmed,2024-12-09 19:54:12,2024-12-09 19:54:12,CASE2057,documents/case_CASE2057.pdf
+BK0134,L21,Bilal Yaqoob,bilal.yaqoob178@outlook.com,0300-0828192,Family Inheritance - Waris Certificate,2026-02-16,10:30,Pending,2025-03-16 19:54:12,2025-07-17 19:54:12,CASE9320,documents/case_CASE9320.pdf
+BK0135,L12,Ehsan Baig,ehsan.baig883@gmail.com,0338-5081506,Cyber Crime Complaint,2026-01-07,12:30,Confirmed,2025-10-06 19:54:12,2025-10-11 19:54:12,CASE5282,documents/case_CASE5282.pdf
+BK0136,L18,Waqas Mughal,waqas.mughal170@outlook.com,0303-5897231,Tenant Rights Protection,2026-01-25,11:30,Pending,2025-10-22 19:54:12,2025-10-22 19:54:12,CASE9841,documents/case_CASE9841.pdf
+BK0137,L04,Bisma Zafar,bisma.zafar584@gmail.com,0303-8247951,Family Inheritance - Waris Certificate,2025-12-18,10:00,Completed,2025-09-01 19:54:12,2025-11-05 19:54:12,CASE3627,documents/case_CASE3627.pdf
+BK0138,L08,Bisma Yaqoob,bisma.yaqoob179@outlook.com,0324-2601541,Divorce Proceedings - Khula,2025-11-26,10:30,Pending,2025-01-28 19:54:12,2025-01-28 19:54:12,CASE3776,documents/case_CASE3776.pdf
+BK0139,L13,Sadia Malik,sadia.malik23@outlook.com,0307-9104347,Consumer Protection Case,2026-02-21,17:30,Confirmed,2025-02-04 19:54:12,2025-06-11 19:54:12,CASE4021,documents/case_CASE4021.pdf
+BK0140,L06,Kashif Warsi,kashif.warsi785@gmail.com,0314-5558978,Tax Evasion Defense,2025-12-21,10:30,Confirmed,2025-10-11 19:54:12,2025-11-06 19:54:12,CASE6937,documents/case_CASE6937.pdf
+BK0141,L08,Arsalan Malik,arsalan.malik208@live.com,0339-9224226,Employment Dispute - Termination,2026-01-04,12:00,Completed,2025-04-19 19:54:12,2025-10-09 19:54:12,CASE2636,documents/case_CASE2636.pdf
+BK0142,L10,Zara Siddiqui,zara.siddiqui971@outlook.com,0333-4107371,Consumer Protection Case,2026-01-25,14:30,Confirmed,2025-02-11 19:54:12,2025-02-11 19:54:12,CASE1290,documents/case_CASE1290.pdf
+BK0143,L19,Muhammad Chaudhry,muhammad.chaudhry227@yahoo.com,0327-8045136,Intellectual Property - Trademark,2026-02-10,11:30,Completed,2025-10-06 19:54:12,2025-10-06 19:54:12,CASE7786,documents/case_CASE7786.pdf
+BK0144,L07,Ayesha Abbasi,ayesha.abbasi385@gmail.com,0342-6710337,Insurance Claim Dispute,2025-12-17,17:00,Completed,2025-05-16 19:54:12,2025-11-16 19:54:12,CASE6859,documents/case_CASE6859.pdf
+BK0145,L08,Khalid Zafar,khalid.zafar692@yahoo.com,0319-9260270,Court Marriage Registration,2026-01-17,09:00,Cancelled,2025-04-26 19:54:12,2025-09-09 19:54:12,CASE8849,documents/case_CASE8849.pdf
+BK0146,L10,Palwasha Bashir,palwasha.bashir490@outlook.com,0331-8630053,Rental Agreement - Eviction,2026-02-11,14:30,Completed,2025-05-29 19:54:12,2025-05-29 19:54:12,CASE4230,documents/case_CASE4230.pdf
+BK0147,L12,Fahad Dawood,fahad.dawood142@gmail.com,0338-1971107,Immigration Case - Visa Issues,2026-01-17,09:00,Pending,2025-08-02 19:54:12,2025-11-12 19:54:12,CASE4649,documents/case_CASE4649.pdf
+BK0148,L22,Laiba Siddiqui,laiba.siddiqui572@gmail.com,0334-8253425,Cyber Crime Complaint,2025-11-30,10:00,Confirmed,2025-03-12 19:54:12,2025-06-20 19:54:12,CASE5437,documents/case_CASE5437.pdf
+BK0149,L02,Sara Yousuf,sara.yousuf428@live.com,0349-6064967,Tax Evasion Defense,2026-01-23,11:00,Completed,2025-09-24 19:54:12,2025-11-23 19:54:12,CASE7488,documents/case_CASE7488.pdf
+BK0150,L01,Hussain Farooq,hussain.farooq459@hotmail.com,0325-0707156,Employment Dispute - Termination,2026-02-07,09:30,Confirmed,2025-09-02 19:54:12,2025-11-16 19:54:12,CASE7501,documents/case_CASE7501.pdf
+BK0151,L14,Bilal Saeed,bilal.saeed972@hotmail.com,0314-4877434,Immigration Case - Visa Issues,2025-11-30,11:00,Completed,2025-08-21 19:54:12,2025-08-21 19:54:12,CASE1806,documents/case_CASE1806.pdf
+BK0152,L12,Usman Siddiqui,usman.siddiqui837@hotmail.com,0303-4236419,Tenant Rights Protection,2026-01-31,13:00,Confirmed,2025-08-14 19:54:12,2025-08-14 19:54:12,CASE9061,documents/case_CASE9061.pdf
+BK0153,L12,Uzma Farooq,uzma.farooq132@yahoo.com,0310-3182868,Consumer Protection Case,2026-01-17,15:00,Pending,2025-11-21 19:54:12,2025-11-21 19:54:12,CASE5131,documents/case_CASE5131.pdf
+BK0154,L06,Ayesha Gill,ayesha.gill116@hotmail.com,0339-0555599,Business Contract - Partnership,2026-01-03,16:00,Pending,2025-01-11 19:54:12,2025-05-29 19:54:12,CASE6978,documents/case_CASE6978.pdf
+BK0155,L21,Khalid Khalid,khalid.khalid16@gmail.com,0315-1991218,Family Inheritance - Waris Certificate,2025-11-29,10:00,Pending,2024-12-13 19:54:12,2025-09-10 19:54:12,CASE5887,documents/case_CASE5887.pdf
+BK0156,L04,Tariq Butt,tariq.butt923@live.com,0319-7623235,Intellectual Property - Trademark,2026-02-03,14:00,Confirmed,2024-12-28 19:54:12,2025-06-09 19:54:12,CASE5697,documents/case_CASE5697.pdf
+BK0157,L11,Ali Khan,ali.khan88@live.com,0327-0949851,Divorce Proceedings - Khula,2026-02-13,13:00,Pending,2025-03-22 19:54:12,2025-09-16 19:54:12,CASE8826,documents/case_CASE8826.pdf
+BK0158,L09,Ibrahim Alam,ibrahim.alam119@gmail.com,0304-6457840,Tenant Rights Protection,2026-01-10,12:30,Completed,2025-06-25 19:54:12,2025-06-25 19:54:12,CASE7172,documents/case_CASE7172.pdf
+BK0159,L03,Babar Warsi,babar.warsi865@gmail.com,0305-2924113,Child Custody Battle,2026-01-15,12:00,Confirmed,2025-02-17 19:54:12,2025-08-17 19:54:12,CASE7545,documents/case_CASE7545.pdf
+BK0160,L05,Muhammad Jamil,muhammad.jamil585@outlook.com,0317-9788580,Intellectual Property - Trademark,2026-01-25,16:00,Pending,2025-09-21 19:54:12,2025-11-08 19:54:12,CASE8687,documents/case_CASE8687.pdf
+BK0161,L21,Asif Malik,asif.malik693@gmail.com,0323-7792330,Child Custody Battle,2026-01-17,09:00,Confirmed,2025-10-12 19:54:12,2025-10-12 19:54:12,CASE9389,documents/case_CASE9389.pdf
+BK0162,L14,Hassan Mirza,hassan.mirza354@outlook.com,0332-0784698,Immigration Case - Visa Issues,2026-01-12,13:00,Confirmed,2025-01-16 19:54:12,2025-07-26 19:54:12,CASE3736,documents/case_CASE3736.pdf
+BK0163,L22,Saima Virk,saima.virk117@outlook.com,0329-3580297,Insurance Claim Dispute,2026-02-20,12:00,Completed,2025-10-22 19:54:12,2025-11-02 19:54:12,CASE6609,documents/case_CASE6609.pdf
+BK0164,L08,Gulnaz Sheikh,gulnaz.sheikh64@outlook.com,0331-9549432,Business License Application,2025-12-26,13:30,Confirmed,2025-08-12 19:54:12,2025-08-25 19:54:12,CASE3395,documents/case_CASE3395.pdf
+BK0165,L07,Javeria Mughal,javeria.mughal574@gmail.com,0300-8515433,Domestic Violence Case,2026-02-16,15:30,Completed,2025-08-05 19:54:12,2025-11-23 19:54:12,CASE8128,documents/case_CASE8128.pdf
+BK0166,L19,Rabia Nawaz,rabia.nawaz434@gmail.com,0344-4721525,Tenant Rights Protection,2025-12-14,14:00,Confirmed,2025-11-03 19:54:12,2025-11-20 19:54:12,CASE7751,documents/case_CASE7751.pdf
+BK0167,L01,Junaid Qureshi,junaid.qureshi450@outlook.com,0301-3517555,Court Marriage Registration,2025-12-24,11:00,Pending,2024-12-06 19:54:12,2025-06-26 19:54:12,CASE7805,documents/case_CASE7805.pdf
+BK0168,L06,Kiran Tanveer,kiran.tanveer814@hotmail.com,0336-9225320,Labor Union Dispute,2025-11-26,12:30,Confirmed,2025-04-13 19:54:12,2025-04-13 19:54:12,CASE9098,documents/case_CASE9098.pdf
+BK0169,L19,Omar Baig,omar.baig438@gmail.com,0308-2922124,Tenant Rights Protection,2026-01-21,09:00,Confirmed,2025-04-06 19:54:12,2025-11-23 19:54:12,CASE5721,documents/case_CASE5721.pdf
+BK0170,L03,Javed Gill,javed.gill8@gmail.com,0310-3301108,Labor Union Dispute,2026-01-28,11:00,Pending,2025-05-09 19:54:12,2025-10-12 19:54:12,CASE6882,documents/case_CASE6882.pdf
+BK0171,L23,Iram Yaqoob,iram.yaqoob836@yahoo.com,0322-5695050,Corruption Case - NAB Reference,2025-12-27,15:30,Pending,2025-01-28 19:54:12,2025-01-28 19:54:12,CASE7824,documents/case_CASE7824.pdf
+BK0172,L07,Kashif Malik,kashif.malik655@outlook.com,0345-1278873,Family Inheritance - Waris Certificate,2026-02-02,09:00,Confirmed,2025-09-15 19:54:12,2025-09-20 19:54:12,CASE3803,documents/case_CASE3803.pdf
+BK0173,L03,Sara Rashid,sara.rashid232@live.com,0339-5361344,Drug Offense Defense,2026-01-27,09:30,Pending,2025-06-19 19:54:12,2025-06-19 19:54:12,CASE9603,documents/case_CASE9603.pdf
+BK0174,L20,Arsalan Butt,arsalan.butt298@outlook.com,0310-5469927,Bank Loan Recovery,2025-12-03,12:00,Pending,2025-10-06 19:54:12,2025-11-17 19:54:12,CASE3488,documents/case_CASE3488.pdf
+BK0175,L18,Gulnaz Rashid,gulnaz.rashid212@gmail.com,0324-2677867,Drug Offense Defense,2025-12-25,17:00,Cancelled,2024-12-11 19:54:12,2025-07-08 19:54:12,CASE2034,documents/case_CASE2034.pdf
+BK0176,L22,Anum Butt,anum.butt352@outlook.com,0327-5839758,Criminal Defense - FIR Quashing,2026-02-20,11:30,Completed,2025-07-06 19:54:12,2025-07-06 19:54:12,CASE1013,documents/case_CASE1013.pdf
+BK0177,L18,Muhammad Malik,muhammad.malik125@outlook.com,0321-1312902,Drug Offense Defense,2025-12-12,11:30,Pending,2025-09-24 19:54:12,2025-11-18 19:54:12,CASE1917,documents/case_CASE1917.pdf
+BK0178,L02,Zain Javed,zain.javed431@outlook.com,0305-6116157,Family Inheritance - Waris Certificate,2025-12-30,15:00,Completed,2025-08-08 19:54:12,2025-08-19 19:54:12,CASE9767,documents/case_CASE9767.pdf
+BK0179,L15,Omar Virk,omar.virk506@outlook.com,0309-7415707,Intellectual Property - Trademark,2025-12-21,11:00,Confirmed,2025-02-20 19:54:12,2025-10-07 19:54:12,CASE3871,documents/case_CASE3871.pdf
+BK0180,L13,Arsalan Zia,arsalan.zia267@outlook.com,0339-8283011,Corruption Case - NAB Reference,2026-02-17,17:00,Confirmed,2025-03-24 19:54:12,2025-06-23 19:54:12,CASE7892,documents/case_CASE7892.pdf
+BK0181,L04,Palwasha Chaudhry,palwasha.chaudhry693@live.com,0300-3849853,Criminal Defense - FIR Quashing,2025-12-20,16:00,Completed,2025-05-13 19:54:12,2025-05-13 19:54:12,CASE4155,documents/case_CASE4155.pdf
+BK0182,L11,Nadia Abbasi,nadia.abbasi4@yahoo.com,0324-7819188,Drug Offense Defense,2026-01-14,12:00,Completed,2024-11-25 19:54:12,2024-11-25 19:54:12,CASE6562,documents/case_CASE6562.pdf
+BK0183,L20,Tahira Siddiqui,tahira.siddiqui72@outlook.com,0345-4577701,Drug Offense Defense,2026-02-19,10:30,Confirmed,2025-05-08 19:54:12,2025-05-08 19:54:12,CASE2698,documents/case_CASE2698.pdf
+BK0184,L04,Zara Raza,zara.raza934@outlook.com,0327-5247470,Family Inheritance - Waris Certificate,2025-12-20,15:00,Completed,2024-12-11 19:54:12,2024-12-11 19:54:12,CASE7382,documents/case_CASE7382.pdf
+BK0185,L17,Imran Virk,imran.virk764@outlook.com,0313-3498843,Property Transfer - Registry,2026-02-06,17:30,Completed,2025-03-09 19:54:12,2025-09-04 19:54:12,CASE7244,documents/case_CASE7244.pdf
+BK0186,L23,Bushra Nawaz,bushra.nawaz319@hotmail.com,0321-2675254,Consumer Protection Case,2026-02-14,16:30,Completed,2024-12-22 19:54:12,2024-12-22 19:54:12,CASE3502,documents/case_CASE3502.pdf
+BK0187,L09,Asif Warsi,asif.warsi806@gmail.com,0301-7032462,Insurance Claim Dispute,2026-01-27,09:30,Pending,2025-02-24 19:54:12,2025-09-30 19:54:12,CASE8409,documents/case_CASE8409.pdf
+BK0188,L01,Abdullah Chaudhry,abdullah.chaudhry93@gmail.com,0306-4507936,Child Custody Battle,2026-02-16,11:00,Confirmed,2025-05-29 19:54:12,2025-05-29 19:54:12,CASE6572,documents/case_CASE6572.pdf
+BK0189,L25,Mehak Alam,mehak.alam383@yahoo.com,0334-2097302,Labor Union Dispute,2025-12-27,16:00,Confirmed,2025-10-28 19:54:12,2025-11-08 19:54:12,CASE4989,documents/case_CASE4989.pdf
+BK0190,L07,Aisha Malik,aisha.malik293@gmail.com,0304-9848546,Criminal Defense - FIR Quashing,2026-01-23,13:00,Cancelled,2025-11-09 19:54:12,2025-11-19 19:54:12,CASE5772,documents/case_CASE5772.pdf
+BK0191,L04,Rabia Warsi,rabia.warsi392@outlook.com,0319-2924754,Employment Dispute - Termination,2025-12-05,11:30,Completed,2025-04-10 19:54:12,2025-04-10 19:54:12,CASE5485,documents/case_CASE5485.pdf
+BK0192,L16,Nida Javed,nida.javed400@gmail.com,0322-5014747,Tenant Rights Protection,2026-01-14,12:00,Confirmed,2025-04-23 19:54:12,2025-09-05 19:54:12,CASE6199,documents/case_CASE6199.pdf
+BK0193,L16,Farah Sheikh,farah.sheikh850@outlook.com,0308-3562065,Consumer Protection Case,2025-12-06,10:00,Completed,2025-08-24 19:54:12,2025-11-17 19:54:12,CASE5510,documents/case_CASE5510.pdf
+BK0194,L10,Hina Virk,hina.virk700@outlook.com,0314-5204278,Corruption Case - NAB Reference,2026-02-17,16:30,Pending,2025-04-01 19:54:12,2025-11-12 19:54:12,CASE1147,documents/case_CASE1147.pdf
+BK0195,L24,Rukhsar Shah,rukhsar.shah599@live.com,0321-3529331,Corruption Case - NAB Reference,2025-12-23,11:30,Pending,2025-08-13 19:54:12,2025-09-02 19:54:12,CASE9849,documents/case_CASE9849.pdf
+BK0196,L01,Asif Gill,asif.gill329@outlook.com,0339-2353760,Personal Injury Claim - Accident,2026-01-13,13:00,Pending,2025-05-07 19:54:12,2025-05-07 19:54:12,CASE8771,documents/case_CASE8771.pdf
+BK0197,L02,Zara Dawood,zara.dawood153@live.com,0334-5717775,Criminal Defense - FIR Quashing,2025-12-23,09:30,Confirmed,2025-09-18 19:54:12,2025-09-18 19:54:12,CASE3335,documents/case_CASE3335.pdf
+BK0198,L20,Waqas Yousuf,waqas.yousuf160@live.com,0316-5507316,Labor Union Dispute,2026-02-04,14:00,Confirmed,2025-03-21 19:54:12,2025-08-06 19:54:12,CASE3835,documents/case_CASE3835.pdf
+BK0199,L25,Tariq Sheikh,tariq.sheikh678@gmail.com,0325-2044878,Intellectual Property - Trademark,2025-12-26,14:00,Completed,2025-10-29 19:54:12,2025-10-29 19:54:12,CASE1076,documents/case_CASE1076.pdf
+BK0200,L01,Zainab Hussain,zainab.hussain232@yahoo.com,0312-6069392,Labor Union Dispute,2026-01-18,12:00,Pending,2024-12-17 19:54:12,2025-10-04 19:54:12,CASE8964,documents/case_CASE8964.pdf
+BK0201,L02,Hira Mirza,hira.mirza863@yahoo.com,0325-2274415,Tenant Rights Protection,2026-01-02,17:30,Pending,2025-05-30 19:54:12,2025-08-14 19:54:12,CASE1443,documents/case_CASE1443.pdf
+BK0202,L18,Danish Chaudhry,danish.chaudhry476@outlook.com,0341-6551005,Family Inheritance - Waris Certificate,2025-12-26,12:00,Pending,2025-01-21 19:54:12,2025-09-12 19:54:12,CASE5684,documents/case_CASE5684.pdf
+BK0203,L12,Palwasha Shah,palwasha.shah732@hotmail.com,0328-0233948,Domestic Violence Case,2025-12-25,15:30,Completed,2025-06-29 19:54:12,2025-09-11 19:54:12,CASE1045,documents/case_CASE1045.pdf
+BK0204,L16,Nadia Warsi,nadia.warsi801@live.com,0301-0852101,Divorce Proceedings - Khula,2025-12-31,09:00,Completed,2025-05-25 19:54:12,2025-11-14 19:54:12,CASE2773,documents/case_CASE2773.pdf
+BK0205,L02,Javed Zafar,javed.zafar75@hotmail.com,0302-8794387,Business Contract - Partnership,2026-01-02,17:30,Completed,2025-09-20 19:54:12,2025-09-20 19:54:12,CASE9013,documents/case_CASE9013.pdf
+BK0206,L11,Erum Javed,erum.javed634@hotmail.com,0314-7905918,Bank Loan Recovery,2025-12-14,13:00,Confirmed,2025-03-08 19:54:12,2025-03-08 19:54:12,CASE5272,documents/case_CASE5272.pdf
+BK0207,L13,Mehak Virk,mehak.virk140@outlook.com,0328-3510485,Business License Application,2025-12-08,17:00,Confirmed,2025-04-07 19:54:12,2025-11-21 19:54:12,CASE9254,documents/case_CASE9254.pdf
+BK0208,L21,Majid Hashmi,majid.hashmi241@yahoo.com,0312-1225470,Personal Injury Claim - Accident,2025-12-18,12:30,Confirmed,2025-08-02 19:54:12,2025-08-02 19:54:12,CASE7265,documents/case_CASE7265.pdf
+BK0209,L23,Ali Khan,ali.khan757@gmail.com,0316-7027339,Divorce Proceedings - Khula,2025-12-23,11:30,Pending,2025-01-27 19:54:12,2025-01-27 19:54:12,CASE2470,documents/case_CASE2470.pdf
+BK0210,L09,Mariam Saeed,mariam.saeed628@outlook.com,0312-1816035,Intellectual Property - Trademark,2025-12-17,11:00,Confirmed,2025-02-24 19:54:12,2025-09-14 19:54:12,CASE7216,documents/case_CASE7216.pdf
+BK0211,L18,Arsalan Iqbal,arsalan.iqbal674@gmail.com,0317-1886438,Intellectual Property - Trademark,2025-12-03,09:00,Completed,2025-11-16 19:54:12,2025-11-16 19:54:12,CASE7993,documents/case_CASE7993.pdf
+BK0212,L11,Maria Dawood,maria.dawood382@yahoo.com,0308-8226003,Child Custody Battle,2026-01-10,16:00,Confirmed,2025-03-15 19:54:12,2025-09-04 19:54:12,CASE1647,documents/case_CASE1647.pdf
+BK0213,L04,Aisha Sheikh,aisha.sheikh809@gmail.com,0337-0470092,Business Contract - Partnership,2026-01-30,14:00,Confirmed,2025-04-17 19:54:12,2025-04-17 19:54:12,CASE6691,documents/case_CASE6691.pdf
+BK0214,L15,Arsalan Zafar,arsalan.zafar930@hotmail.com,0338-9880148,Drug Offense Defense,2026-02-01,13:00,Completed,2025-06-27 19:54:12,2025-06-27 19:54:12,CASE6769,documents/case_CASE6769.pdf
+BK0215,L13,Laiba Rahman,laiba.rahman197@hotmail.com,0316-7960454,Tenant Rights Protection,2025-12-19,15:30,Confirmed,2025-11-20 19:54:12,2025-11-23 19:54:12,CASE9666,documents/case_CASE9666.pdf
+BK0216,L06,Tariq Virk,tariq.virk544@hotmail.com,0334-5661819,Drug Offense Defense,2026-02-12,09:30,Pending,2025-04-02 19:54:12,2025-09-24 19:54:12,CASE4643,documents/case_CASE4643.pdf
+BK0217,L14,Arsalan Pervaiz,arsalan.pervaiz417@yahoo.com,0344-9761027,Business License Application,2025-12-16,15:00,Pending,2025-03-19 19:54:12,2025-03-19 19:54:12,CASE1023,documents/case_CASE1023.pdf
+BK0218,L06,Majid Abbasi,majid.abbasi895@live.com,0311-3591246,Employment Dispute - Termination,2026-01-31,09:00,Confirmed,2025-08-31 19:54:12,2025-09-05 19:54:12,CASE3081,documents/case_CASE3081.pdf
+BK0219,L08,Asif Iqbal,asif.iqbal690@live.com,0322-6061987,Domestic Violence Case,2026-01-09,12:30,Confirmed,2024-11-24 19:54:12,2024-11-24 19:54:12,CASE3926,documents/case_CASE3926.pdf
+BK0220,L25,Bushra Dawood,bushra.dawood948@live.com,0328-0612948,Drug Offense Defense,2026-02-16,13:30,Pending,2025-01-20 19:54:12,2025-11-02 19:54:12,CASE9728,documents/case_CASE9728.pdf
+BK0221,L24,Mariam Khan,mariam.khan914@gmail.com,0309-5435399,Corruption Case - NAB Reference,2026-02-09,17:30,Completed,2025-11-02 19:54:12,2025-11-02 19:54:12,CASE9830,documents/case_CASE9830.pdf
+BK0222,L06,Maria Ahmed,maria.ahmed565@gmail.com,0305-1269886,Domestic Violence Case,2025-12-09,17:30,Completed,2025-06-22 19:54:12,2025-10-16 19:54:12,CASE6674,documents/case_CASE6674.pdf
+BK0223,L22,Hamza Rahman,hamza.rahman598@gmail.com,0306-2021975,Domestic Violence Case,2026-02-20,17:00,Pending,2025-08-01 19:54:12,2025-08-01 19:54:12,CASE8594,documents/case_CASE8594.pdf
+BK0224,L04,Bilal Abbasi,bilal.abbasi215@live.com,0306-1256032,Property Transfer - Registry,2025-12-24,13:30,Confirmed,2025-10-28 19:54:12,2025-10-28 19:54:12,CASE4387,documents/case_CASE4387.pdf
+BK0225,L06,Ibrahim Iqbal,ibrahim.iqbal881@gmail.com,0348-5469604,Labor Union Dispute,2026-02-16,10:30,Pending,2025-09-26 19:54:12,2025-11-09 19:54:12,CASE3171,documents/case_CASE3171.pdf
+BK0226,L20,Saad Alam,saad.alam1@hotmail.com,0314-7412826,Immigration Case - Visa Issues,2026-01-03,09:30,Confirmed,2025-08-05 19:54:12,2025-09-02 19:54:12,CASE9767,documents/case_CASE9767.pdf
+BK0227,L16,Bisma Zafar,bisma.zafar702@live.com,0316-7407274,Tenant Rights Protection,2026-02-05,16:00,Completed,2025-05-27 19:54:12,2025-10-30 19:54:12,CASE4012,documents/case_CASE4012.pdf
+BK0228,L18,Yasmin Shah,yasmin.shah126@gmail.com,0316-8485361,Drug Offense Defense,2026-01-16,15:30,Pending,2025-07-28 19:54:12,2025-10-04 19:54:12,CASE1375,documents/case_CASE1375.pdf
+BK0229,L06,Rukhsar Hussain,rukhsar.hussain272@hotmail.com,0342-3068218,Tenant Rights Protection,2025-12-20,16:30,Completed,2025-03-05 19:54:12,2025-08-22 19:54:12,CASE7475,documents/case_CASE7475.pdf
+BK0230,L21,Khadija Butt,khadija.butt434@gmail.com,0342-0165533,Business Contract - Partnership,2026-02-13,10:30,Confirmed,2025-09-05 19:54:12,2025-09-26 19:54:12,CASE4598,documents/case_CASE4598.pdf
+BK0231,L25,Ali Bashir,ali.bashir674@hotmail.com,0320-3735309,Immigration Case - Visa Issues,2026-01-30,15:00,Pending,2025-08-14 19:54:12,2025-10-27 19:54:12,CASE1309,documents/case_CASE1309.pdf
+BK0232,L07,Chanda Shah,chanda.shah240@yahoo.com,0343-1920204,Criminal Defense - FIR Quashing,2026-01-05,11:00,Confirmed,2025-07-25 19:54:12,2025-11-10 19:54:12,CASE8905,documents/case_CASE8905.pdf
+BK0233,L22,Anum Khalid,anum.khalid791@yahoo.com,0325-4515707,Divorce Proceedings - Khula,2025-12-19,17:00,Confirmed,2025-07-19 19:54:12,2025-07-19 19:54:12,CASE1402,documents/case_CASE1402.pdf
+BK0234,L01,Zara Virk,zara.virk341@hotmail.com,0304-6947206,Banking Fraud Case,2026-01-03,17:30,Cancelled,2025-10-15 19:54:12,2025-10-15 19:54:12,CASE1907,documents/case_CASE1907.pdf
+BK0235,L03,Nasir Ahmed,nasir.ahmed137@outlook.com,0313-8633560,Labor Union Dispute,2025-12-23,10:00,Confirmed,2025-08-23 19:54:12,2025-08-23 19:54:12,CASE6419,documents/case_CASE6419.pdf
+BK0236,L21,Babar Mughal,babar.mughal997@live.com,0349-6330880,Immigration Case - Visa Issues,2025-12-02,14:00,Confirmed,2025-03-07 19:54:12,2025-09-25 19:54:12,CASE9101,documents/case_CASE9101.pdf
+BK0237,L04,Tariq Jamil,tariq.jamil231@outlook.com,0349-3244521,Business License Application,2026-02-01,16:30,Confirmed,2025-01-12 19:54:12,2025-01-12 19:54:12,CASE6645,documents/case_CASE6645.pdf
+BK0238,L23,Anum Raza,anum.raza175@outlook.com,0321-3070843,Tax Evasion Defense,2026-01-12,15:00,Completed,2025-04-05 19:54:12,2025-10-07 19:54:12,CASE1609,documents/case_CASE1609.pdf
+BK0239,L25,Junaid Dawood,junaid.dawood736@hotmail.com,0302-3122408,Court Marriage Registration,2025-12-24,10:00,Completed,2025-06-26 19:54:12,2025-11-02 19:54:12,CASE4375,documents/case_CASE4375.pdf
+BK0240,L19,Nasir Dawood,nasir.dawood920@outlook.com,0321-1441455,Insurance Claim Dispute,2026-01-09,10:30,Confirmed,2025-10-04 19:54:12,2025-10-07 19:54:12,CASE8120,documents/case_CASE8120.pdf
+BK0241,L15,Zainab Mughal,zainab.mughal570@hotmail.com,0349-5770976,Insurance Claim Dispute,2026-02-03,14:30,Confirmed,2025-04-18 19:54:12,2025-04-18 19:54:12,CASE1906,documents/case_CASE1906.pdf
+BK0242,L21,Mariam Mirza,mariam.mirza808@live.com,0325-6859386,Child Custody Battle,2026-01-16,13:30,Pending,2024-12-07 19:54:12,2024-12-07 19:54:12,CASE1993,documents/case_CASE1993.pdf
+BK0243,L05,Mariam Umar,mariam.umar965@outlook.com,0337-1982348,Employment Dispute - Termination,2026-01-08,16:30,Pending,2025-01-22 19:54:12,2025-01-22 19:54:12,CASE9601,documents/case_CASE9601.pdf
+BK0244,L21,Kiran Sheikh,kiran.sheikh43@hotmail.com,0312-0539245,Immigration Case - Visa Issues,2025-12-03,16:30,Pending,2025-03-15 19:54:12,2025-03-15 19:54:12,CASE1160,documents/case_CASE1160.pdf
+BK0245,L20,Mariam Dawood,mariam.dawood86@yahoo.com,0345-6554513,Corruption Case - NAB Reference,2026-02-01,17:00,Completed,2025-05-29 19:54:12,2025-11-19 19:54:12,CASE7966,documents/case_CASE7966.pdf
+BK0246,L07,Bushra Ali,bushra.ali1@gmail.com,0315-5861343,Criminal Defense - FIR Quashing,2026-01-18,14:30,Pending,2025-08-16 19:54:12,2025-09-01 19:54:12,CASE3871,documents/case_CASE3871.pdf
+BK0247,L10,Nida Yaqoob,nida.yaqoob728@gmail.com,0315-7720226,Divorce Proceedings - Khula,2026-01-12,14:30,Completed,2025-05-06 19:54:12,2025-08-06 19:54:12,CASE1831,documents/case_CASE1831.pdf
+BK0248,L11,Rizwan Rahman,rizwan.rahman475@yahoo.com,0313-3423477,Business Contract - Partnership,2026-01-21,16:30,Completed,2025-10-08 19:54:12,2025-10-25 19:54:12,CASE5836,documents/case_CASE5836.pdf
+BK0249,L05,Erum Baig,erum.baig615@outlook.com,0324-4684738,Banking Fraud Case,2025-12-11,14:30,Completed,2025-05-29 19:54:12,2025-08-08 19:54:12,CASE2425,documents/case_CASE2425.pdf
+BK0250,L08,Waqas Yaqoob,waqas.yaqoob182@yahoo.com,0309-4875398,Cyber Crime Complaint,2026-01-18,17:00,Completed,2025-04-24 19:54:12,2025-09-01 19:54:12,CASE5713,documents/case_CASE5713.pdf
+BK0251,L10,Rukhsar Khalid,rukhsar.khalid719@live.com,0340-4120134,Business License Application,2026-02-19,11:30,Completed,2025-06-24 19:54:12,2025-06-24 19:54:12,CASE7254,documents/case_CASE7254.pdf
+BK0252,L20,Rukhsar Butt,rukhsar.butt33@outlook.com,0323-6587532,Rental Agreement - Eviction,2025-12-14,09:00,Confirmed,2025-04-13 19:54:12,2025-07-25 19:54:12,CASE8311,documents/case_CASE8311.pdf
+BK0253,L14,Zain Warsi,zain.warsi815@yahoo.com,0347-7102408,Family Inheritance - Waris Certificate,2026-01-17,17:30,Confirmed,2025-03-29 19:54:12,2025-09-07 19:54:12,CASE5511,documents/case_CASE5511.pdf
+BK0254,L23,Danish Nawaz,danish.nawaz391@gmail.com,0322-3858994,Child Custody Battle,2025-12-27,13:00,Confirmed,2025-08-26 19:54:12,2025-08-26 19:54:12,CASE4891,documents/case_CASE4891.pdf
+BK0255,L17,Palwasha Abbasi,palwasha.abbasi138@outlook.com,0348-5998659,Court Marriage Registration,2026-02-13,10:00,Confirmed,2024-12-17 19:54:12,2025-09-30 19:54:12,CASE7732,documents/case_CASE7732.pdf
+BK0256,L09,Saba Ali,saba.ali22@gmail.com,0347-7584042,Divorce Proceedings - Khula,2026-02-18,10:00,Confirmed,2025-07-06 19:54:12,2025-10-11 19:54:12,CASE7894,documents/case_CASE7894.pdf
+BK0257,L03,Mariam Dawood,mariam.dawood295@gmail.com,0332-2101172,Consumer Protection Case,2025-11-27,15:30,Pending,2025-02-27 19:54:12,2025-07-28 19:54:12,CASE6097,documents/case_CASE6097.pdf
+BK0258,L03,Yasmin Gill,yasmin.gill552@yahoo.com,0336-1142091,Bank Loan Recovery,2025-12-14,15:30,Confirmed,2025-01-31 19:54:12,2025-01-31 19:54:12,CASE5529,documents/case_CASE5529.pdf
+BK0259,L06,Laiba Pervaiz,laiba.pervaiz260@gmail.com,0307-7195598,Tenant Rights Protection,2026-02-03,11:00,Completed,2025-08-27 19:54:12,2025-08-27 19:54:12,CASE4721,documents/case_CASE4721.pdf
+BK0260,L04,Fatima Cheema,fatima.cheema473@live.com,0349-6611398,Banking Fraud Case,2025-12-09,11:00,Completed,2025-10-16 19:54:12,2025-11-20 19:54:12,CASE8872,documents/case_CASE8872.pdf

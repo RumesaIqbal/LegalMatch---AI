@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lawyer Recommender</title>
+  <style>
+    :root {
+      --primary-colour: #4f8ef7;
+      --background: #0d1117;
+      --card-bg: rgba(255,255,255,0.05);
+      --text-light: #e1e4e8;
+      --accent: #56d9fe;
+    }
+    body { margin: 0; font-family: 'Segoe UI', Tahoma, Verdana; background: var(--background); color: var(--text-light); }
+    a { color: var(--accent); text-decoration: none; }
+    .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 2rem 0; }
+    .hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 4rem 0; }
+    .hero .text { flex: 1 1 450px; padding: 1rem; }
+    .hero .text h1 { font-size: 3rem; margin: 0 0 1rem; color: var(--accent); }
+    .hero .text p { font-size: 1.2rem; line-height: 1.4; }
+    .hero .form { flex: 1 1 400px; padding: 1rem; background: var(--card-bg); border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.6); }
+    .hero .form input, .hero .form select, .hero .form button, .hero .form textarea {
+      width: 100%; padding: 0.75rem 1rem; margin-bottom: 1rem; border: none; border-radius: 6px; font-size: 1rem; background: #161b22; color: var(--text-light);
+    }
+    .hero .form button { background: var(--primary-colour); color: #fff; cursor: pointer; transition: background 0.3s; }
+    .hero .form button:hover { background: var(--accent); }
+    .results { margin-top: 2rem; }
+    .results h2 { color: var(--accent); margin-bottom: 1rem; }
+    .lawyer-card { background: #161b22; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+    .footer { text-align: center; padding: 2rem 0; color: #8b949e; }
+    @media (max-width: 768px) { .hero { flex-direction: column; } .hero .text, .hero .form { flex: 1 1 auto; } }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <section class="hero">
+    <div class="text">
+      <h1>Find Your Perfect Lawyer Match</h1>
+      <p>Describe your case and select a practice area — we'll recommend top lawyers aligned with your needs.</p>
+    </div>
+    <div class="form">
+      <form id="lawyerForm">
+        <input type="text" name="case_title" placeholder="Case Title" required>
+        <textarea name="case_description" placeholder="Case Description" rows="3"></textarea>
+        <select name="practice_area">
+          <option value="">Select Practice Area</option>
+          <option value="Property">Property</option>
+          <option value="Family">Family</option>
+          <option value="Criminal">Criminal</option>
+          <option value="Corporate">Corporate</option>
+        </select>
+        <button type="submit">Get Recommendations</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="results" id="results"></section>
+
+  <footer class="footer">
+    &copy; 2025 Lawyer Recommender. All rights reserved.
+  </footer>
+</div>
+
+<script>
+document.getElementById('lawyerForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  
+  const formData = new FormData(this);
+  const data = {};
+  formData.forEach((value, key) => data[key] = value || null);
+
+  try {
+    const response = await fetch('/api/recommend', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+
+    if (!response.ok) throw new Error('Network response was not ok');
+
+    const resJson = await response.json();
+    const lawyers = resJson.results;
+    const resultsDiv = document.getElementById('results');
+    resultsDiv.innerHTML = '<h2>Recommended Lawyers</h2>';
+
+    if (!lawyers || lawyers.length === 0) {
+      resultsDiv.innerHTML += '<p>No lawyers found for your criteria.</p>';
+      return;
+    }
+
+    lawyers.forEach(lawyer => {
+      const card = document.createElement('div');
+      card.className = 'lawyer-card';
+      card.innerHTML = `
+        <strong>${lawyer.Name || 'N/A'}</strong><br>
+        Specialization: ${lawyer.Specialization || 'N/A'}<br>
+        Rating: ${lawyer.RatingScore.toFixed(2)}<br>
+        Availability: ${lawyer.AvailabilityScore >= 0.5 ? 'Active' : 'Inactive'}<br>
+        Content Match: ${(lawyer.ContentSim*100).toFixed(1)}%
+      `;
+      resultsDiv.appendChild(card);
+    });
+
+  } catch (err) {
+    console.error(err);
+    alert('Error fetching recommendations. Check console for details.');
+  }
+});
+</script>
+
+</body>
+</html>
+
